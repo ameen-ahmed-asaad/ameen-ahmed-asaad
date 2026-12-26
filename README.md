@@ -1,6 +1,6 @@
 # Ameen Ahmed Asaad
 
-I'm a first-year Artificial Intelligence student at Sohar University, Oman. I build AI agents, web apps and websites.
+I'm a first-year Artificial Intelligence student at Sohar University, Oman, and the Level 1 Student Representative. I build AI agents, web apps and websites.
 
 ## Projects
 
