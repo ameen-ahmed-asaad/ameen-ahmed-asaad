@@ -16,8 +16,6 @@ I'm a first-year Artificial Intelligence student at Sohar University, Oman. I'm 
 
 The two business websites are demo copies of real client projects, with made-up names and pictures.
 
-I use AI-assisted coding and I'm learning the fundamentals behind it.
-
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/ameen-ahmed-asaad-7936b6458/)
