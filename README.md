@@ -7,7 +7,11 @@ I'm a first-year Artificial Intelligence student at Sohar University, Oman. I'm 
 - **[Restaurant Ordering](https://github.com/ameen-ahmed-asaad/restaurant-ordering-demo)**: a menu page for customers and a live dashboard for staff. Python, Flask, SQLite.
 - **[Ameen AI Trader](https://github.com/ameen-ahmed-asaad/Ameen-AI-Trader)**: ten rule-based agents and a judge that decide together, with paper money. Python.
 - **[Stock Analyzer](https://github.com/ameen-ahmed-asaad/stock-analyzer)**: tests trading strategies on past data they have not seen. Python.
-- **Client websites**: two business websites in Arabic and English. The code is private.
+- **[Travel Agency Website](https://github.com/ameen-ahmed-asaad/travel-agency-website-demo)**: bookings, visas and a control panel for staff, in Arabic and English. JavaScript, Cloudflare Workers.
+- **[Law Firm Website](https://github.com/ameen-ahmed-asaad/law-firm-website-demo)**: a fast static site in Arabic and English. JavaScript, Node.js.
+- **[Portfolio Website](https://github.com/ameen-ahmed-asaad/portfolio-website)**: my web design work on one animated page. HTML, CSS, JavaScript.
+
+The two business websites are demo copies of real client projects, with made-up names and pictures.
 
 I use AI-assisted coding and I'm learning the fundamentals behind it.
 
