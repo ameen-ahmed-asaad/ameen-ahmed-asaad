@@ -1,6 +1,6 @@
 # Ameen Ahmed Asaad
 
-I'm a first-year Artificial Intelligence student at Sohar University, Oman. I'm building strong foundations in programming, and my goal is to become an Agentic AI Software Engineer.
+I'm a first-year Artificial Intelligence student at Sohar University, Oman. I build AI agents, web apps and websites.
 
 ## Projects
 
